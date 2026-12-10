@@ -8,7 +8,7 @@ const { styles, industries } = loadCatalog()
 const today = new Date().toISOString().slice(0, 10)
 
 const urls = [
-  { loc: `${siteUrl}/`, changefreq: 'weekly', priority: '1.0', image: `${siteUrl}/og-image.png`, imageTitle: 'The Design Playground — Studio Vellum' },
+  { loc: `${siteUrl}/`, changefreq: 'weekly', priority: '1.0', image: `${siteUrl}/og-image.png`, imageTitle: 'The Design Playground — Studio Peek' },
   { loc: `${siteUrl}/styles`, changefreq: 'weekly', priority: '0.9', image: `${siteUrl}/og-image.png`, imageTitle: 'All 50 Website Design Styles' },
   { loc: `${siteUrl}/industries`, changefreq: 'weekly', priority: '0.9', image: `${siteUrl}/og-image.png`, imageTitle: 'Website Design Styles by Industry' },
   { loc: `${siteUrl}/combine`, changefreq: 'monthly', priority: '0.8', image: `${siteUrl}/og-image.png`, imageTitle: 'Style Combination Builder' },
@@ -55,7 +55,7 @@ ${urls
 </urlset>
 `
 
-const robots = `# Robots.txt for The Design Playground — Studio Vellum
+const robots = `# Robots.txt for The Design Playground — Studio Peek
 User-agent: *
 Allow: /
 Disallow: /frame/
@@ -64,11 +64,11 @@ Disallow: /api/
 Sitemap: ${siteUrl}/sitemap.xml
 `
 
-const llms = `# The Design Playground — Studio Vellum
+const llms = `# The Design Playground — Studio Peek
 
 > An interactive web design showcase and creative studio platform featuring 50 live, hand-built website design styles, 15 industry guides, and a Style Combination Builder.
 
-Studio Vellum is an independent digital design and engineering studio. Every style demonstrated on this site is an interactive React build rather than a static screenshot.
+Studio Peek is an independent digital design and engineering studio. Every style demonstrated on this site is an interactive React build rather than a static screenshot.
 
 ## Core Pages
 

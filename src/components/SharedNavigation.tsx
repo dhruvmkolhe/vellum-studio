@@ -38,14 +38,14 @@ export default function SharedNavigation() {
         className="mx-auto flex h-16 max-w-[1500px] items-center justify-between px-5 md:h-20 md:px-10"
         aria-label="Primary"
       >
-        <Link to="/" className="group flex items-center gap-3" aria-label="Studio Vellum — The Design Playground home">
+        <Link to="/" className="group flex items-center gap-3" aria-label="Studio Peek — The Design Playground home">
           <span className="relative flex h-8 w-8 items-center justify-center rounded-full border border-bronze/70">
             <span className="font-display text-lg italic leading-none text-bronze transition-transform duration-500 group-hover:rotate-[360deg]">
-              V
+              P
             </span>
           </span>
           <span className="leading-none">
-            <span className="block font-display text-lg tracking-tight text-ivory">Studio Vellum</span>
+            <span className="block font-display text-lg tracking-tight text-ivory">Studio Peek</span>
             <span className="block font-tag text-[8px] uppercase tracking-[0.3em] text-mute">
               The Design Playground
             </span>

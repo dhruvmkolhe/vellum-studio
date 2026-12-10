@@ -18,7 +18,7 @@ const FAQS = [
     a: 'Every entry in The Design Playground is a working, interactive React and CSS build running inside a responsive desktop, tablet, and mobile frame — not a screenshot or static mockup.',
   },
   {
-    q: 'How does Studio Vellum turn a selected style into a custom website?',
+    q: 'How does Studio Peek turn a selected style into a custom website?',
     a: 'Once you choose a style or blend directions in the Combination Builder, we adapt the typography, colour contrast tokens, layout grid, and motion language to your brand, content, and conversion goals.',
   },
   {
@@ -30,7 +30,7 @@ const FAQS = [
     a: 'Use the Industry Explorer across 15 sectors — including SaaS, hospitality, luxury real estate, healthcare, finance, and e-commerce — to review sector challenges, recommended styles, and proven UX patterns.',
   },
   {
-    q: 'What does a typical Studio Vellum engagement include?',
+    q: 'What does a typical Studio Peek engagement include?',
     a: 'Engagements cover brand and visual direction, UX/UI design, responsive frontend engineering, performance and SEO optimization, and optional CMS or e-commerce integration.',
   },
 ]
@@ -61,7 +61,7 @@ export default function DesignPlaygroundLanding() {
   useSeo({
     title: 'The Design Playground — 50 Visual Languages. One Creative Studio.',
     description:
-      'Explore 50 live, interactive website design styles, filter by 15 industries, blend visual directions, and commission a custom website with Studio Vellum.',
+      'Explore 50 live, interactive website design styles, filter by 15 industries, blend visual directions, and commission a custom website with Studio Peek.',
     canonicalPath: '/',
     jsonLd: [
       {

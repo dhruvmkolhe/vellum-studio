@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
   useSeo({
     title: 'Privacy Policy',
     description:
-      'Read how Studio Vellum handles project inquiry details, essential browser storage, and optional analytics consent across The Design Playground.',
+      'Read how Studio Peek collects and protects project inquiry submissions, essential browser storage, and optional analytics consent across the site.',
     canonicalPath: '/privacy',
     breadcrumbs,
     jsonLd: {

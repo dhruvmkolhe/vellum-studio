@@ -1,7 +1,7 @@
-# Robots.txt for The Design Playground — Studio Vellum
+# Robots.txt for The Design Playground — Studio Peek
 User-agent: *
 Allow: /
 Disallow: /frame/
 Disallow: /api/
 
-Sitemap: https://studiovellum.com/sitemap.xml
+Sitemap: https://studiopeek.com/sitemap.xml

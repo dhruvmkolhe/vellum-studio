@@ -1,4 +1,4 @@
-# The Design Playground — Studio Vellum
+# The Design Playground — Studio Peek
 
 An interactive web design showcase and agency platform featuring 50 live, hand-built website design styles, 15 industry guides, a Style Combination Builder, and a project inquiry workflow.
 
@@ -62,7 +62,7 @@ Copy `.env.example` to `.env` (or configure variables in your Vercel project set
 
 ```env
 # Canonical site URL (no trailing slash)
-VITE_SITE_URL=https://studiovellum.com
+VITE_SITE_URL=https://studiopeek.com
 
 # Optional analytics (loaded only after cookie consent)
 VITE_GA_MEASUREMENT_ID=
@@ -101,7 +101,7 @@ npm run dev
 ├── public/
 │   ├── img/                       # Local photography assets used across style demos
 │   ├── og/                        # 50 per-style 1200x630 Open Graph PNG images
-│   ├── favicon.svg                # Studio Vellum monogram favicon
+│   ├── favicon.svg                # Studio Peek monogram favicon
 │   ├── og-image.png               # Default 1200x630 Open Graph share image
 │   ├── robots.txt                 # Generated crawler directives
 │   ├── sitemap.xml                # Generated XML sitemap with image entries

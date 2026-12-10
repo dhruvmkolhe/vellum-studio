@@ -40,7 +40,7 @@ export default function StyleCombinationBuilder() {
   useSeo({
     title: 'Create your own visual direction',
     description:
-      'Blend two or three website design styles to generate a unified visual direction with typography pairings, WCAG contrast checks, and Studio Vellum guidance.',
+      'Blend two or three website design styles to generate a unified visual direction with typography pairings, WCAG contrast checks, and Studio Peek guidance.',
     canonicalPath: '/combine',
     breadcrumbs,
     jsonLd: {

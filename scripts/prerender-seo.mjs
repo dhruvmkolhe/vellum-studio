@@ -15,7 +15,7 @@ const styleMap = new Map(styles.map((s) => [s.slug, s]))
 const industryMap = new Map(industries.map((i) => [i.id, i]))
 
 const DEFAULT_OG_IMAGE = `${siteUrl}/og-image.png`
-const DEFAULT_OG_ALT = 'The Design Playground by Studio Vellum — 50 Visual Languages. One Creative Studio.'
+const DEFAULT_OG_ALT = 'The Design Playground by Studio Peek — 50 Visual Languages. One Creative Studio.'
 
 const escHtml = (s) =>
   String(s)
@@ -27,21 +27,21 @@ const escHtml = (s) =>
 const orgSchema = {
   '@type': 'ProfessionalService',
   '@id': `${siteUrl}/#organization`,
-  name: 'Studio Vellum',
+  name: 'Studio Peek',
   url: siteUrl,
   logo: `${siteUrl}/favicon.svg`,
   image: DEFAULT_OG_IMAGE,
-  email: 'hello@studiovellum.com',
+  email: 'hello@studiopeek.com',
   areaServed: 'Worldwide',
   knowsAbout: ['Web Design', 'Frontend Engineering', 'Design Systems', 'React', 'UI/UX Design'],
-  contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: 'hello@studiovellum.com' },
+  contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: 'hello@studiopeek.com' },
   description: 'Independent digital design and frontend engineering studio behind The Design Playground.',
 }
 
 const websiteSchema = {
   '@type': 'WebSite',
   '@id': `${siteUrl}/#website`,
-  name: 'The Design Playground — Studio Vellum',
+  name: 'The Design Playground — Studio Peek',
   url: siteUrl,
   publisher: { '@id': `${siteUrl}/#organization` },
   potentialAction: {
@@ -57,7 +57,7 @@ const FAQS = [
     a: 'Every entry in The Design Playground is a working, interactive React and CSS build running inside a responsive desktop, tablet, and mobile frame — not a screenshot or static mockup.',
   },
   {
-    q: 'How does Studio Vellum turn a selected style into a custom website?',
+    q: 'How does Studio Peek turn a selected style into a custom website?',
     a: 'Once you choose a style or blend directions in the Combination Builder, we adapt the typography, colour contrast tokens, layout grid, and motion language to your brand, content, and conversion goals.',
   },
   {
@@ -69,7 +69,7 @@ const FAQS = [
     a: 'Use the Industry Explorer across 15 sectors — including SaaS, hospitality, luxury real estate, healthcare, finance, and e-commerce — to review sector challenges, recommended styles, and proven UX patterns.',
   },
   {
-    q: 'What does a typical Studio Vellum engagement include?',
+    q: 'What does a typical Studio Peek engagement include?',
     a: 'Engagements cover brand and visual direction, UX/UI design, responsive frontend engineering, performance and SEO optimization, and optional CMS or e-commerce integration.',
   },
 ]
@@ -155,7 +155,7 @@ buildShell({
   outFile: 'index.html',
   title: 'The Design Playground — 50 Visual Languages. One Creative Studio.',
   description:
-    'Explore 50 live, interactive website design styles, filter by 15 industries, blend visual directions, and commission a custom website with Studio Vellum.',
+    'Explore 50 live, interactive website design styles, filter by 15 industries, blend visual directions, and commission a custom website with Studio Peek.',
   canonicalPath: '/',
   extraJsonLd: [
     {
@@ -177,7 +177,7 @@ buildShell({
     },
   ],
   bodyHtml: `<h1>50 ways to imagine the digital world.</h1>
-<p>Explore 50 live, interactive website design styles, filter by 15 industries, and build your visual direction with Studio Vellum.</p>
+<p>Explore 50 live, interactive website design styles, filter by 15 industries, and build your visual direction with Studio Peek.</p>
 <nav aria-label="Primary"><a href="/styles">All 50 styles</a> · <a href="/industries">Industries</a> · <a href="/combine">Combination builder</a> · <a href="/privacy">Privacy Policy</a></nav>
 <h2>Frequently asked questions</h2>
 ${FAQS.map((f) => `<section><h3>${escHtml(f.q)}</h3><p>${escHtml(f.a)}</p></section>`).join('\n')}
@@ -232,11 +232,11 @@ for (const s of styles) {
     title: `${s.name} — Style No. ${String(s.id).padStart(2, '0')}`,
     description: fitMetaDescription(
       s.description,
-      `Explore the live ${s.name} demonstration, colour palette, typography, and layout system by Studio Vellum.`,
+      `Explore the live ${s.name} demonstration, colour palette, typography, and layout system by Studio Peek.`,
     ),
     canonicalPath: s.route,
     ogImage: `${siteUrl}/og/${s.slug}.png`,
-    ogImageAlt: `${s.name} (${s.category}) — Style No. ${String(s.id).padStart(2, '0')} live web design demonstration by Studio Vellum`,
+    ogImageAlt: `${s.name} (${s.category}) — Style No. ${String(s.id).padStart(2, '0')} live web design demonstration by Studio Peek`,
     breadcrumbs: [
       { name: 'Home', path: '/' },
       { name: 'Styles', path: '/styles' },
@@ -274,7 +274,7 @@ for (const s of styles) {
     title: `${s.brand} — ${s.name} demo`,
     description: fitMetaDescription(
       s.description,
-      `Standalone live demonstration frame for ${s.name} by Studio Vellum.`,
+      `Standalone live demonstration frame for ${s.name} by Studio Peek.`,
     ),
     canonicalPath: s.route,
     robots: 'noindex, nofollow',
@@ -327,7 +327,7 @@ for (const ind of industries) {
     title: `Design styles for ${ind.name}`,
     description: fitMetaDescription(
       ind.summary,
-      `Explore recommended website design styles, challenges, and digital solutions for ${ind.name.toLowerCase()} by Studio Vellum.`,
+      `Explore recommended website design styles, challenges, and digital solutions for ${ind.name.toLowerCase()} by Studio Peek.`,
     ),
     canonicalPath: `/industries/${ind.id}`,
     breadcrumbs: [
@@ -369,7 +369,7 @@ buildShell({
   outFile: 'combine/index.html',
   title: 'Create your own visual direction',
   description:
-    'Blend two or three website design styles to generate a unified visual direction with typography pairings, WCAG contrast checks, and Studio Vellum guidance.',
+    'Blend two or three website design styles to generate a unified visual direction with typography pairings, WCAG contrast checks, and Studio Peek guidance.',
   canonicalPath: '/combine',
   breadcrumbs: [
     { name: 'Home', path: '/' },
@@ -399,7 +399,7 @@ buildShell({
   outFile: 'privacy/index.html',
   title: 'Privacy Policy',
   description:
-    'Read how Studio Vellum collects and protects project inquiry submissions, essential browser storage, and optional analytics consent on our website.',
+    'Read how Studio Peek collects and protects project inquiry submissions, essential browser storage, and optional analytics consent across the site.',
   canonicalPath: '/privacy',
   breadcrumbs: [
     { name: 'Home', path: '/' },
@@ -409,13 +409,13 @@ buildShell({
     {
       '@type': 'WebPage',
       '@id': `${siteUrl}/privacy#webpage`,
-      name: 'Privacy Policy — Studio Vellum',
+      name: 'Privacy Policy — Studio Peek',
       url: `${siteUrl}/privacy`,
       isPartOf: { '@id': `${siteUrl}/#website` },
     },
   ],
   bodyHtml: `<h1>Privacy Policy</h1>
-<p>Studio Vellum collects project inquiry details strictly to respond to your request, uses essential browser storage for recent styles and saved combinations, and enables analytics only with explicit consent.</p>`,
+<p>Studio Peek collects project inquiry details strictly to respond to your request, uses essential browser storage for recent styles and saved combinations, and enables analytics only with explicit consent.</p>`,
 })
 
 // 8. 404.html (real HTTP 404 page on Vercel)

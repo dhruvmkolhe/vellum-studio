@@ -19,7 +19,7 @@ export function loadSiteUrl() {
       }
     }
   }
-  const raw = (process.env.VITE_SITE_URL || 'https://studiovellum.com').replace(/\/+$/, '')
+  const raw = (process.env.VITE_SITE_URL || 'https://studiopeek.com').replace(/\/+$/, '')
   return /^https?:\/\//i.test(raw) ? raw : `https://${raw}`
 }
 

@@ -11,7 +11,7 @@ export default function SharedFooter() {
       <div className="mx-auto max-w-[1500px] px-5 py-20 md:px-10">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="font-tag text-[10px] uppercase tracking-[0.3em] text-bronze">Studio Vellum</p>
+            <p className="font-tag text-[10px] uppercase tracking-[0.3em] text-bronze">Studio Peek</p>
             <h2 className="mt-6 font-display text-4xl leading-[0.95] sm:text-5xl md:text-6xl">
               Fifty languages. <em className="text-bronze">One</em> studio fluent in all of them.
             </h2>
@@ -91,7 +91,7 @@ export default function SharedFooter() {
           </div>
         </div>
         <div className="mt-20 flex flex-col justify-between gap-4 border-t border-ivory/10 pt-8 text-xs text-mute md:flex-row">
-          <p>© {new Date().getFullYear()} Studio Vellum — independent digital design &amp; engineering.</p>
+          <p>© {new Date().getFullYear()} Studio Peek — independent digital design &amp; engineering.</p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <Link className="hover:text-bronze" to="/privacy">
               Privacy Policy

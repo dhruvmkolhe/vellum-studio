@@ -41,7 +41,7 @@ export default async function handler(req, res) {
   if (!record.timeline) errors.push('timeline')
   if (errors.length) return res.status(422).json({ ok: false, error: `Please check: ${errors.join(', ')}.` })
 
-  const id = 'VEL-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase()
+  const id = 'PEEK-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase()
   const payload = { id, receivedAt: new Date().toISOString(), ...record }
 
   const hook = process.env.INQUIRY_WEBHOOK_URL
