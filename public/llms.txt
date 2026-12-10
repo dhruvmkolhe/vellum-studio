@@ -1,0 +1,84 @@
+# The Design Playground — Studio Vellum
+
+> An interactive web design showcase and creative studio platform featuring 50 live, hand-built website design styles, 15 industry guides, and a Style Combination Builder.
+
+Studio Vellum is an independent digital design and engineering studio. Every style demonstrated on this site is an interactive React build rather than a static screenshot.
+
+## Core Pages
+
+- [Home](https://studiovellum.com/): Overview, live featured style switcher, index of 50 styles, industry preview, FAQ, and combination teaser.
+- [All 50 Styles](https://studiovellum.com/styles): Searchable, filterable directory of all 50 visual languages by category and industry.
+- [Industry Explorer](https://studiovellum.com/industries): Design challenges, digital solutions, and recommended styles across 15 industries.
+- [Style Combination Builder](https://studiovellum.com/combine): Blend 2 or 3 visual languages to resolve typography, color palette roles, WCAG contrast, layout, motion, and design tensions.
+- [Privacy Policy](https://studiovellum.com/privacy): Details on inquiry form data handling, browser storage, and analytics consent.
+
+## Industries (15)
+
+- [Hospitality](https://studiovellum.com/industries/hospitality): Hotels, resorts and venues sell a feeling before they sell a room. The site has to carry atmosphere and convert to a booking.
+- [Luxury real estate](https://studiovellum.com/industries/real-estate): High-value property requires restraint, credibility and storytelling around place, light and craft.
+- [Fashion](https://studiovellum.com/industries/fashion): Fashion brands live and die by point of view. The site is a lookbook, a campaign and a shop at once.
+- [Healthcare](https://studiovellum.com/industries/healthcare): Care providers must feel human and calm while meeting strict accessibility and compliance standards.
+- [Education](https://studiovellum.com/industries/education): Schools, academies and learning platforms speak to several audiences at once: students, parents, staff and funders.
+- [Technology](https://studiovellum.com/industries/technology): Technology companies need to make abstract, technical value feel tangible and credible to both engineers and buyers.
+- [SaaS](https://studiovellum.com/industries/saas): SaaS sites are growth engines: positioning, product storytelling, pricing and sign-up must work as one system.
+- [Finance](https://studiovellum.com/industries/finance): Financial brands must earn trust instantly, simplify numbers and make regulated information approachable.
+- [Automotive](https://studiovellum.com/industries/automotive): Automotive brands sell desire and engineering. Sites must feel cinematic while handling configurators and dealer journeys.
+- [E-commerce](https://studiovellum.com/industries/ecommerce): Online retail needs a brand that sticks and a funnel that converts, from first impression to checkout.
+- [Architecture](https://studiovellum.com/industries/architecture): Practices are judged on rigour and taste. The site must present projects with the same precision as the buildings.
+- [Food and beverage](https://studiovellum.com/industries/food): Restaurants, producers and drinks brands must make people hungry, curious and ready to book or buy.
+- [Entertainment](https://studiovellum.com/industries/entertainment): Festivals, studios and venues compete for attention. The site has to create anticipation and sell tickets.
+- [Professional services](https://studiovellum.com/industries/professional): Consultancies, law and accounting firms sell expertise. The site must make intangible thinking feel concrete.
+- [Manufacturing](https://studiovellum.com/industries/manufacturing): Industrial companies need to communicate capability, certifications and scale to procurement teams and engineers.
+
+## Implemented Design Styles (50)
+
+- [Neobrutalist](https://studiovellum.com/styles/neobrutalist) (Bold & Expressive): Thick outlines, hard offset shadows and unapologetic colour. Interfaces that look built, not polished.
+- [Swiss International](https://studiovellum.com/styles/swiss-international) (Systematic & Structured): Objective typography on a strict modular grid. Asymmetry, flush-left text and a single red signal.
+- [Editorial](https://studiovellum.com/styles/editorial) (Editorial & Typographic): Magazine pacing on the web: large serifs, drop caps, pull quotes and images placed with intent.
+- [Glassmorphism](https://studiovellum.com/styles/glassmorphism) (Futuristic & Digital): Frosted, translucent layers floating over luminous colour fields — depth through blur and light.
+- [Retro-Futuristic](https://studiovellum.com/styles/retro-futuristic) (Retro & Nostalgic): The future as imagined in 1962: atomic optimism, sunbursts, rounded chrome and space-age travel posters.
+- [Bauhaus](https://studiovellum.com/styles/bauhaus) (Systematic & Structured): Form follows function. Primary colours, primitive shapes and geometric type assembled like a construction kit.
+- [Art Deco](https://studiovellum.com/styles/art-deco) (Ornamental & Historic): Jazz-age glamour: gold geometry, stepped forms, sunrays and symmetrical grandeur on deep black.
+- [Minimal](https://studiovellum.com/styles/minimal) (Minimal & Refined): Only what is necessary. Whitespace as material, quiet type and products that speak for themselves.
+- [Flat Design](https://studiovellum.com/styles/flat-design) (Bold & Expressive): Clean shapes, bright solid colour and zero faux-depth. Friendly, fast and instantly legible.
+- [Material Design](https://studiovellum.com/styles/material-design) (Systematic & Structured): A tactile system of paper-like surfaces, meaningful elevation, ripples and a floating action button.
+- [Neumorphic](https://studiovellum.com/styles/neumorphic) (Tactile & Dimensional): Soft extruded controls carved from a single surface — like a device milled from matte plastic.
+- [Monochromatic](https://studiovellum.com/styles/monochromatic) (Minimal & Refined): A single hue explored through every tint and shade. Cohesive, calm and quietly confident.
+- [Scandinavian](https://studiovellum.com/styles/scandinavian) (Minimal & Refined): Light, warm and functional. Natural materials, muted tones and a calm sense of hygge.
+- [Japandi](https://studiovellum.com/styles/japandi) (Minimal & Refined): Japanese wabi-sabi meets Nordic function. Imperfect textures, vertical rhythm and meaningful emptiness.
+- [Dark Mode](https://studiovellum.com/styles/dark-mode) (Futuristic & Digital): Developer-grade darkness: precise greys, glowing focus states and product UI as the hero.
+- [Modernist](https://studiovellum.com/styles/modernist) (Systematic & Structured): Mid-century optimism: Futura-like type, walnut and mustard, clean lines and confident geometry.
+- [Organic](https://studiovellum.com/styles/organic) (Organic & Natural): Hand-shaped curves, earthy pigments and soft serifs. Websites that feel grown rather than built.
+- [Corporate](https://studiovellum.com/styles/corporate) (Systematic & Structured): Credible, structured and conversion-minded. Clear proof, clear services, clear next step.
+- [Tech Forward](https://studiovellum.com/styles/tech-forward) (Futuristic & Digital): Engineering as aesthetic: acid accents, monospace telemetry and live-feeling system graphics.
+- [Luxury Minimal](https://studiovellum.com/styles/luxury-minimal) (Minimal & Refined): Warm ivory, elegant serifs and patient whitespace. Luxury expressed through restraint.
+- [Neo-Geo](https://studiovellum.com/styles/neo-geo) (Bold & Expressive): Contemporary geometric abstraction: tessellations, bold primitives and rhythmic pattern systems.
+- [Kinetic Typography](https://studiovellum.com/styles/kinetic-typography) (Editorial & Typographic): Type that moves, stretches and reacts. Words become the motion graphics.
+- [Gradient Modern](https://studiovellum.com/styles/gradient-modern) (Futuristic & Digital): Mesh gradients, luminous colour and crisp UI. The confident visual language of modern software.
+- [Typography First](https://studiovellum.com/styles/typography-first) (Editorial & Typographic): No images needed. Scale, rhythm, italics and line length carry the entire brand.
+- [Metropolitan Maximalist](https://studiovellum.com/styles/metropolitan-maximalist) (Bold & Expressive): More is more: layered patterns, clashing colours, neon signage and the energy of a city at 2am.
+- [Y2K Revival](https://studiovellum.com/styles/y2k-revival) (Retro & Nostalgic): Chrome bubbles, holographic gradients, sparkles and the glossy optimism of the year 2000.
+- [Digital Brutalism](https://studiovellum.com/styles/digital-brutalism) (Bold & Expressive): Raw HTML honesty: default links, system serifs, tables and visible structure as a statement.
+- [Collage Aesthetic](https://studiovellum.com/styles/collage-aesthetic) (Bold & Expressive): Cut paper, torn edges, tape and photocopies. Analog scrapbook energy translated to the screen.
+- [International Typographic Style](https://studiovellum.com/styles/international-typographic) (Systematic & Structured): Wayfinding-grade clarity: objective pictograms, colour-coded systems and information as architecture.
+- [Spatial 3D](https://studiovellum.com/styles/spatial-3d) (Futuristic & Digital): Interfaces with real depth: perspective, parallax planes and objects that turn as you move.
+- [Cinematic](https://studiovellum.com/styles/cinematic) (Bold & Expressive): Letterboxed frames, film grain and a graded colour palette. Every scroll is a scene.
+- [Vintage Analog](https://studiovellum.com/styles/vintage-analog) (Retro & Nostalgic): Faded film, warm sepia, typewriter labels and the comfort of things made by hand decades ago.
+- [Memphis Design](https://studiovellum.com/styles/memphis-design) (Retro & Nostalgic): Squiggles, confetti, terrazzo and clashing pastels — the irreverent 1980s Milan movement.
+- [Data-Driven Design](https://studiovellum.com/styles/data-driven) (Systematic & Structured): Charts, tickers and numbers as the hero. Information density made clear and beautiful.
+- [Art Nouveau](https://studiovellum.com/styles/art-nouveau) (Ornamental & Historic): Whiplash curves, botanical ornament and arched frames inspired by Mucha and Guimard.
+- [Neo-Art Deco](https://studiovellum.com/styles/neo-art-deco) (Ornamental & Historic): Deco geometry reimagined: teal and coral, brass linework and contemporary wide sans.
+- [Postmodern](https://studiovellum.com/styles/postmodern) (Bold & Expressive): Classical columns with a wink. Pastel marble, ironic quotation and playful historical collage.
+- [Cyberpunk](https://studiovellum.com/styles/cyberpunk) (Futuristic & Digital): Neon on near-black, HUD frames, glitches and katakana. High tech, low life, maximum atmosphere.
+- [Vaporwave](https://studiovellum.com/styles/vaporwave) (Retro & Nostalgic): Sunset grids, marble busts and pastel neon. Nostalgia for a digital mall that never existed.
+- [Claymorphism](https://studiovellum.com/styles/claymorphism) (Tactile & Dimensional): Puffy, inflated 3D surfaces with soft inner shadows. Friendly, squishable and reassuring.
+- [Skeuomorphic](https://studiovellum.com/styles/skeuomorphic) (Tactile & Dimensional): Real materials rendered in CSS: brushed metal, walnut, leather, glowing LEDs and turnable knobs.
+- [Pixel Art / 8-Bit](https://studiovellum.com/styles/pixel-art) (Retro & Nostalgic): Chunky pixels, chiptune palettes and game UI. Nostalgic, playful and perfectly crisp.
+- [Generative Art](https://studiovellum.com/styles/generative-art) (Futuristic & Digital): Code-driven visuals that are different every time. Flow fields, noise and algorithmic beauty.
+- [Biomorphic](https://studiovellum.com/styles/biomorphic) (Organic & Natural): Living, cellular forms that morph and breathe. Science rendered soft, translucent and alive.
+- [Architectural](https://studiovellum.com/styles/architectural) (Systematic & Structured): Blueprint precision: dimension lines, section drawings, concrete greys and measured whitespace.
+- [High-Fashion Editorial](https://studiovellum.com/styles/high-fashion-editorial) (Editorial & Typographic): Couture confidence: vast Didone mastheads, cropped imagery and dramatic negative space.
+- [Neo-Industrial](https://studiovellum.com/styles/neo-industrial) (Tactile & Dimensional): Steel, rust and safety yellow. Stencilled type, rivets and the honest muscle of manufacturing.
+- [Playful Contemporary](https://studiovellum.com/styles/playful-contemporary) (Bold & Expressive): Bouncy, sticker-laden and joyful — bold colour and personality without losing usability.
+- [Museum / Gallery Inspired](https://studiovellum.com/styles/museum-gallery) (Minimal & Refined): White-cube calm: wall captions, catalogue numbers and artworks given room to breathe.
+- [Risograph Print](https://studiovellum.com/styles/risograph-print) (Retro & Nostalgic): Two-ink overprints, misregistration and grain. The tactile charm of independent print culture.

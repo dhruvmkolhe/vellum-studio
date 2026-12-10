@@ -1,0 +1,7 @@
+# Robots.txt for The Design Playground — Studio Vellum
+User-agent: *
+Allow: /
+Disallow: /frame/
+Disallow: /api/
+
+Sitemap: https://studiovellum.com/sitemap.xml
