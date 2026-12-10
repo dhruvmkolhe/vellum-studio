@@ -86,7 +86,7 @@ npm run dev
 | --- | --- |
 | `npm run dev` | Start Vite development server (with local JSX source-location tags enabled in dev only) |
 | `npm run lint` | Run ESLint across the codebase |
-| `npm run build` | Runs `prebuild` (`sitemap.xml`, `robots.txt`, `llms.txt`), `tsc -b`, `vite build`, and `postbuild` static HTML pre-rendering |
+| `npm run build` | Type-check (`tsc -b`), generate SEO files (`sitemap.xml`, `robots.txt`, `llms.txt`), build with Vite, and pre-render static HTML routes into `dist/` |
 | `npm run preview` | Preview the production `dist/` build locally |
 | `node scripts/verify-seo.mjs` | Verify all pre-rendered HTML files, canonicals, meta descriptions, `<h1>` counts, JSON-LD, OG images, and absence of production source maps |
 

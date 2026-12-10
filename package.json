@@ -5,9 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node scripts/generate-seo-files.mjs",
     "build": "tsc -b && vite build",
-    "postbuild": "node scripts/prerender-seo.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

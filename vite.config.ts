@@ -1,10 +1,27 @@
-import { defineConfig, loadEnv } from 'vite'
+import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+// @ts-expect-error -- local ESM build helper without type declarations
+import { generateSeoFiles } from './scripts/generate-seo-files.mjs'
+// @ts-expect-error -- local ESM build helper without type declarations
+import { prerenderSeo } from './scripts/prerender-seo.mjs'
+
+function seoBuildPlugin(): Plugin {
+  return {
+    name: 'studio-peek-seo-build',
+    apply: 'build',
+    buildStart() {
+      generateSeoFiles()
+    },
+    closeBundle() {
+      prerenderSeo()
+    },
+  }
+}
 
 // https://vite.dev/config/
 export default defineConfig(async ({ command, mode }) => {
-  const plugins = [react(), tailwindcss()]
+  const plugins = [react(), tailwindcss(), seoBuildPlugin()]
   // Only inject JSX source-location tags during local dev server, never in production builds
   if (command === 'serve') {
     try {
